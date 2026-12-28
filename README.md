@@ -11,6 +11,8 @@ A lightweight game clip and screen recorder for Windows. It holds the last momen
 | Save a clip | Alt+F10 |
 | Start or stop recording | Alt+F9 |
 
+You can also save a clip by saying a word of your choice, in any language: *Settings > Replay > Your word*.
+
 Something is wrong or missing? [Open an issue](https://github.com/httpsNumai/clipment/issues).
 
 © 2026 Numai Alyamani. All rights reserved. What you may do with Clipment is in the [license](LICENSE), and how it handles your data is in the [privacy policy](PRIVACY.md).
@@ -20,5 +22,7 @@ Something is wrong or missing? [Open an issue](https://github.com/httpsNumai/cli
 برنامج خفيف لتسجيل الشاشة ومقاطع الألعاب على Windows. يحتفظ بآخر لحظات لعبك، وباختصار واحد تصبح مقطعًا. وكل ما يسجّله يبقى على جهازك.
 
 **التثبيت:** نزّل `ClipmentSetup.exe` من [أحدث إصدار](https://github.com/httpsNumai/clipment/releases/latest) وشغّله. يعمل على Windows 10 (2004) أو أحدث، ويعثر البرنامج بعد تثبيته على الإصدارات الجديدة بنفسه.
+
+ويمكنك أيضًا حفظ المقطع بكلمة تختارها أنت، بأي لغة: من الإعدادات، ثم الإعادة، ثم كلمتك.
 
 هل واجهتك مشكلة؟ [افتح موضوعًا](https://github.com/httpsNumai/clipment/issues).
